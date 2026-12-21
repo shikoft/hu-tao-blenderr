@@ -1,4 +1,4 @@
-# Hù lại nhé! · Hu Tao & Boo Tao
+# Hu Tao & Boo Tao
 
 Fan animation Genshin Impact dài 12 giây, dựng bằng Blender 5.0.1.
 
